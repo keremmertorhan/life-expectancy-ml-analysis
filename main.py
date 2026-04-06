@@ -5,7 +5,7 @@ from sklearn.linear_model import LinearRegression
 import numpy as np
 
 #Load dataset
-df = pd.read_csv("LifeExpectancy (3).csv")  
+df = pd.read_csv("data.csv")  
 
 
 life_col = [col for col in df.columns if "Life" in col][0]
